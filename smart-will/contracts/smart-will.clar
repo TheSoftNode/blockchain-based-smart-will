@@ -4,12 +4,6 @@
 ;; description: SmartWill enables users to create digital wills with beneficiary management,
 ;;              asset distribution, time locks, and social recovery features
 
-;; traits
-;;
-
-;; token definitions
-;;
-
 ;; constants
 (define-constant CONTRACT_OWNER tx-sender)
 (define-constant ERR_UNAUTHORIZED (err u401))
@@ -118,7 +112,8 @@
     {
         will-id: uint,
         guardian-address: principal,
-    } ;; composite key
+    }
+    ;; composite key
     {
         is-active: bool,
         added-at: uint,
